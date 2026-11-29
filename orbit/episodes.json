@@ -1,0 +1,114 @@
+[
+ {
+  "number": 1,
+  "title": "1. The Solar System",
+  "file": "orbit-001-the-solar-system-v2-end.mp3",
+  "seconds": 1770,
+  "date": "Wed, 28 Oct 2026 12:00:00 +0000",
+  "notes": "A slow journey outward from the Sun, past each planet in turn, to the edge of the Solar System. Read by a synthetic voice. Script written and fact-checked by the show's team.",
+  "guid": "orbit-001",
+  "season": 1
+ },
+ {
+  "number": 2,
+  "title": "2. The Moon",
+  "file": "orbit-002-the-moon-v2-end.mp3",
+  "seconds": 810,
+  "date": "Wed, 28 Oct 2026 12:05:00 +0000",
+  "notes": "Our only natural companion: its one face, its seas of old lava, its long days and nights, the tides, the visitors who walked there, and the mirrors they left behind. Read by a synthetic voice. Script written and fact-checked by the show's team.",
+  "guid": "orbit-002",
+  "season": 1
+ },
+ {
+  "number": 3,
+  "title": "3. Mars",
+  "file": "orbit-003-mars-v2-end.mp3",
+  "seconds": 946,
+  "date": "Wed, 28 Oct 2026 12:36:24 +0000",
+  "notes": "The red planet, slowly: its rusted dust and blue sunsets, the greatest volcano and canyon in the Solar System, the old riverbeds, two small moons, and the patient machines that still work there. Read by a synthetic voice. Script written and fact-checked by the show's team.",
+  "guid": "orbit-003",
+  "season": 1
+ },
+ {
+  "number": 4,
+  "title": "4. The Life of the Hubble Space Telescope",
+  "file": "orbit-004-hubble-end.mp3",
+  "seconds": 1111,
+  "date": "Wed, 28 Oct 2026 16:59:02 +0000",
+  "counted": true,
+  "notes": "Spherical aberration: when a mirror's edge and centre bring light to slightly different points, every star gets a soft halo. Hubble's mirror had it, by one fiftieth of the width of a hair. An idea written before the first rocket reached orbit, a mirror ground precisely wrong, astronauts who mended it by hand, and a grain of empty sky that held thousands of galaxies... Inside: a school bus with a mirror, fifteen sunrises a day, glasses for a telescope, the Pillars of Creation, a comet falling into Jupiter. James Webb will be mentioned too. Chapters: The idea · The bus with a mirror · The launch · The flaw · The repair · The deep field · The pillars · The visits · The long watch · Still there. Sources: NASA and Space Telescope Science Institute histories. Read by a synthetic voice; script written and fact-checked by the show's team.",
+  "guid": "orbit-004",
+  "season": 1
+ },
+ {
+  "number": 5,
+  "title": "5. Jupiter, the King of the Planets",
+  "file": "orbit-005-jupiter-end.mp3",
+  "seconds": 1985,
+  "date": "Wed, 28 Oct 2026 22:20:20 GMT",
+  "counted": true,
+  "notes": "Galilean moons: from Galileo Galilei, who first saw them in January 1610 and took them for four little stars. A storm wider than the Earth that has been turning for nearly two hundred years, a world with nowhere to land, four moons that changed what people believed about the heavens, and a comet that fell in pieces while the whole world watched... Inside: the speed of light measured by a small moon, a flower of storms at the pole, a moon of volcanoes, an ocean under the ice, three moons keeping time like dancers. Ole Rømer will be there too. Chapters: The wandering star · Four little stars · The face of the giant · The Great Red Spot · Inside · The visitors · The day the comet fell · A family of worlds · On the way · The king. Sources: NASA (Pioneer, Voyager, Galileo, Juno), ESA (Juice), Galileo's Sidereus Nuncius. Read by a synthetic voice; script written and fact-checked by the show's team.",
+  "guid": "orbit-005",
+  "season": 1
+ },
+ {
+  "number": 6,
+  "title": "6. Saturn and Its Rings",
+  "file": "orbit-006-saturn-end.mp3",
+  "seconds": 3015,
+  "date": "Wed, 28 Oct 2026 23:17:51 GMT",
+  "counted": true,
+  "notes": "Ring-plane crossing: the moment, twice in every Saturn year, when the rings turn edge-on to the Earth and almost vanish. It happened to Galileo in 1612, and again in March 2025. A planet lighter than water, rings as wide as most of the way to the Moon and as thin as a house is tall, and a spacecraft that spent thirteen years there and then, on purpose, fell into its sky... Inside: Galileo's ears, a sheet of paper three kilometres wide, a hexagon at the pole, pebbles of ice on Titan, fountains on a small white moon, a planet that rings like a bell, the day the Earth smiled. Christiaan Huygens and Giovanni Cassini will be there too. Chapters: The slow wanderer · The ears · What the rings are made of · The visitors · Cassini · Titan · The fountains of Enceladus · A family of moons · The planet itself · How old are the rings? · The day the Earth smiled · The grand finale · The ringed planet. Sources: NASA and ESA (Pioneer 11, Voyager, Cassini-Huygens), Huygens' Systema Saturnium, Galileo's letters. Read by a synthetic voice; script written and fact-checked by the show's team.",
+  "guid": "orbit-006",
+  "season": 1
+ },
+ {
+  "number": 7,
+  "title": "7. Uranus and Neptune, the Ice Giants",
+  "file": "orbit-007-ice-giants.mp3",
+  "seconds": 3249,
+  "date": "Wed, 11 Nov 2026 14:31:20 GMT",
+  "counted": true,
+  "notes": "Ice giant: a planet made mostly of water, ammonia and methane, crushed into a hot, dense fluid under a deep blanket of hydrogen air. Uranus and Neptune are the only two we know in our own solar system. A planet that rolls around the Sun on its side, with forty-two years of daylight at each pole; a second blue world found with a pen before anyone saw it; and one small spacecraft that passed them both, once, and went on... Inside: a musician's comet, a planet first named after a king, a star that blinked five times, rings named for liberty, equality and fraternity, a cliff twice the height of Everest, the fastest winds of any planet, diamonds that may fall through the dark, and a moon that goes backwards and sends up plumes of dust. William Herschel and Urbain Le Verrier will be there too. Chapters: The far cold · A musician's comet · The planet found with a pen · What an ice giant is · Rolling on its side · The rings in the dark · The long road · Moons from the theatre · The windiest world · Triton · Seen again · The ones not yet sent · The ice giants. Sources: NASA and JPL (Voyager 2), ESA/Hubble, ESA/Webb and STScI, Royal Museums Greenwich, Elliot et al. in Nature (1977), the US Planetary Science Decadal Survey (2022). Read by a synthetic voice; script written and fact-checked by the show's team.",
+  "guid": "orbit-007",
+  "season": 1
+ },
+ {
+  "number": 8,
+  "title": "8. Pluto and the Kuiper Belt",
+  "file": "orbit-008-pluto.mp3",
+  "seconds": 3368,
+  "date": "Wed, 18 Nov 2026 15:05:05 GMT",
+  "counted": true,
+  "notes": "A farm boy at a blink comparator, a schoolgirl at a breakfast table in Oxford, and a moon first seen as a bump on a photograph: the story of how Pluto was found, named and slowly shrank, and how it turned out to be the first of a whole belt of icy worlds beyond Neptune. Then New Horizons arrives in 2015 to find nitrogen glaciers, mountains of water ice and a blue sky, and flies on to Arrokoth, the most distant world ever visited. Chapters: The edge of the light · Planet X · The farm boy · A name from Oxford · The shrinking planet · A double world · The third zone · The vote · The fastest start · The heart · Blue sky · The beyond · Pluto. Sources: NASA (New Horizons), the IAU, Lowell Observatory. Read by a synthetic voice; script written and fact-checked by the show's team.",
+  "guid": "orbit-008",
+  "season": 1
+ },
+ {
+  "number": 9,
+  "title": "9. The Sun",
+  "file": "orbit-009-sun.mp3",
+  "audio": "orbit-audio",
+  "bytes": 34721481,
+  "seconds": 2893,
+  "date": "Wed, 25 Nov 2026 14:35:00 GMT",
+  "counted": true,
+  "notes": "Star: a ball of gas so large and so heavy that its own weight squeezes its centre hot enough to join atoms together and make light. The Sun is the nearest one, and the only star close enough to have a face. Tonight we go towards it: through its light, into its weather, and down to the core where its light is made... a light that wanders outward for an age before its last eight minutes to the Earth.\n\nInside: an element found in the Sun before it was found on the Earth, a young astronomer at Harvard who worked out what the stars are made of, a fire that is not a fire, a whole star humming with sound too low for any ear, a crown far hotter than the face below it, the storm of 1859 that set the telegraph wires sparking, an eclipse that tested Einstein, a spacecraft that has flown closer to the Sun than any machine before it, ghost particles caught in a gold mine, and the long future of our star.\n\nChapters:\n00:00 Opening\n01:30 The nearest star\n03:38 How far away?\n07:40 A star like many others\n09:52 What the Sun is made of\n13:06 The fire that is not a fire\n16:38 The long way out\n18:50 The boiling face\n21:10 The ringing Sun\n24:02 Spots on the Sun\n26:36 The crown\n28:17 The wind from the Sun\n30:05 The storm of eighteen fifty-nine\n32:52 The lights in the sky\n34:40 The darkened day\n37:21 Touching the Sun\n39:38 The ghost particles\n42:12 The light that arrives\n43:58 The long future\n46:13 The Sun\n\nSources: NASA (Sun fact sheet and NASA Science), NASA and JHU/APL (Parker Solar Probe), ESA (Solar Orbiter and SOHO), NOAA's Space Weather Prediction Center, the Royal Society and Royal Museums Greenwich, Harvard, the Nobel Prize pages, Britannica, the Royal Society of Chemistry.\n\nRead by a synthetic voice; script written and fact-checked by the show's team.",
+  "guid": "orbit-009"
+ },
+ {
+  "number": "long-1",
+  "kind": "bonus",
+  "title": "The Outer Worlds: the long edition",
+  "file": "orbit-long-01-outer-worlds.mp3",
+  "audio": "orbit-audio",
+  "bytes": 77306349,
+  "seconds": 9663,
+  "date": "Fri, 20 Nov 2026 03:47:44 GMT",
+  "counted": true,
+  "image": "long-01-outer-worlds.jpg",
+  "notes": "Three of our lectures joined into one long, unbroken evening: Saturn and its rings, the ice giants Uranus and Neptune, and Pluto at the edge of the light, with a few quiet words between them. Nothing new to keep up with; just one long, slow drift outward through the Solar System.\n\nChapters:\n00:00 Opening\n00:32 Part one: Saturn\n50:28 Part two: Uranus and Neptune, the ice giants\n1:44:43 Part three: Pluto and the Kuiper Belt\n\nPictures: NASA/JPL-Caltech/Space Science Institute (Cassini), NASA/JPL (Voyager 2), NASA/JHUAPL/SwRI (New Horizons). Read by a synthetic voice; scripts written and fact-checked by the show's team.",
+  "guid": "orbit-long-01",
+  "season": 2
+ }
+]
