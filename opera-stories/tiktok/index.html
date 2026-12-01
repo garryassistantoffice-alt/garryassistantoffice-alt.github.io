@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>TikTok sign-in code</title>
+<style>:root{--bg:#0b0b10;--ink:#ddd;--gold:#d4a85a}@media (prefers-color-scheme: light){:root{--bg:#faf7f0;--ink:#222;--gold:#8a6420}}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Georgia,serif;padding:32px 16px}main{max-width:680px;margin:auto}a{color:var(--gold)}h1,h2{color:var(--gold);font-weight:400}code{display:block;word-break:break-all;padding:14px;border:1px solid var(--gold);border-radius:6px;font:16px/1.5 ui-monospace,Menlo,monospace}button{font:18px Georgia,serif;margin-top:14px;padding:10px 22px;border-radius:24px;border:1px solid var(--gold);background:transparent;color:var(--gold)}</style></head><body><main>
+<h1>Almost done</h1>
+<div id="good" hidden>
+<p>Copy this and paste it to Garry in your private Telegram chat:</p>
+<code id="said"></code>
+<button id="copy" type="button">Copy</button>
+<p id="copied" hidden>Copied. Now paste it to Garry (the code works for a few minutes only).</p>
+</div>
+<div id="bad" hidden><p>TikTok did not give a code: <span id="why"></span>. Type <i>tiktok login</i> to Garry and try the new link.</p></div>
+<p><a href="../privacy.html">Privacy</a></p>
+</main>
+<script>
+(function () {
+  var asked = new URLSearchParams(window.location.search);
+  var code = asked.get("code"), state = asked.get("state") || "";
+  if (code) {
+    var said = "tiktok code: " + code + (state ? " state " + state : "");
+    document.getElementById("said").textContent = said;
+    document.getElementById("good").hidden = false;
+    document.getElementById("copy").addEventListener("click", function () {
+      function done() { document.getElementById("copied").hidden = false; }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(said).then(done, function () { window.getSelection().selectAllChildren(document.getElementById("said")); });
+      } else { window.getSelection().selectAllChildren(document.getElementById("said")); }
+    });
+    if (window.history && window.history.replaceState) { window.history.replaceState(null, "", window.location.pathname); }
+  } else {
+    document.getElementById("why").textContent = asked.get("error_description") || asked.get("error") || "nothing came back";
+    document.getElementById("bad").hidden = false;
+  }
+})();
+</script>
+</body></html>
