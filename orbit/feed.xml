@@ -5,9 +5,9 @@
   <link>https://garryassistantoffice-alt.github.io/orbit/</link>
   <atom:link href="https://garryassistantoffice-alt.github.io/orbit/feed.xml" rel="self" type="application/rss+xml"/>
   <language>en</language>
-  <description>Slow, quiet lectures about the planets, the moons, the stars and the space between them, told calmly for the late hours. Read by a synthetic voice.</description>
-  <itunes:author>Slow Orbit</itunes:author>
-  <itunes:summary>Slow, quiet lectures about the planets, the moons, the stars and the space between them, told calmly for the late hours. Read by a synthetic voice.</itunes:summary>
+  <description>Slow, quiet lectures about the planets, the moons, the stars and the space between them, told calmly for the late hours. Read by a synthetic voice. A Late Hours Audio production.</description>
+  <itunes:author>Late Hours Audio</itunes:author>
+  <itunes:summary>Slow, quiet lectures about the planets, the moons, the stars and the space between them, told calmly for the late hours. Read by a synthetic voice. A Late Hours Audio production.</itunes:summary>
   <itunes:image href="https://garryassistantoffice-alt.github.io/orbit/cover.jpg"/>
   <itunes:category text="Science"><itunes:category text="Astronomy"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
