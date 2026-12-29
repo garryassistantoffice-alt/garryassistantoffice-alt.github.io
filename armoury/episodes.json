@@ -197,5 +197,17 @@
   "guid": "armoury-bonus-xmas-1",
   "season": 2,
   "kind": "bonus"
+ },
+ {
+  "number": 15,
+  "title": "15. The Two-Handers",
+  "file": "armoury-015-two-handers.mp3",
+  "audio": "armoury-audio",
+  "bytes": 37605084,
+  "seconds": 2350,
+  "date": "Tue, 29 Dec 2026 15:01:30 GMT",
+  "counted": true,
+  "notes": "A sword for two hands, often taller than the men who carried it. Inside: the weight of a giant, the blade below the blade, arms like a ship's yard, carrying it on the shoulder, the soldiers on double pay, the guard and the watch, and the German, Italian, Spanish and English ways with the great sword, side by side.\n\nChapters:\n00:00 Opening\n03:14 A sword for two hands\n05:24 The weight of a giant\n07:59 The blade below the blade\n09:54 Arms like a ship's yard\n11:36 On the shoulder\n13:37 The flame\n15:33 Double pay\n18:32 The guard and the watch\n21:00 The swords that never fought\n23:01 The German way\n24:58 The Italian way\n28:07 The Spanish way\n30:45 The English way\n32:02 Side by side\n34:08 Evening\n\nSources: the Royal Armouries; the British Museum's Sword of State of the Earl of Chester; the Metropolitan Museum, the Philadelphia Museum of Art and the Cleveland Museum of Art on the swords of Duke Julius's guard; the Landeszeughaus Graz; A. Shore, The Two-Handed Great Sword (2004). Read by a synthetic voice; script written and fact-checked by the show's team. Additional sounds: Joseph Sardin, BigSoundBank.com (CC0).; opening anvil: siccSoundFX",
+  "image": "armoury-015.jpg"
  }
 ]
