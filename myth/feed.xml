@@ -13,7 +13,49 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <podcast:guid>786eae09-9c92-5ffa-95bc-559dadce3b63</podcast:guid>
-  <itunes:owner><itunes:name>Myth and Score</itunes:name><itunes:email>garry.assistant.office@gmail.com</itunes:email></itunes:owner>
+  <item>
+    <title>14. Was The Blue Danube a Flop at First?</title>
+    <description>A New Year special. Inside: the waltz king, a city after a lost war, a men&#x27;s choir and its comic words, the night in a covered swimming baths, what the audience really did, the waltz without its words, Paris and London, Boston, Brahms&#x27;s little compliment, the waltz in space, and the New Year&#x27;s concert in Vienna.
+
+Chapters:
+00:00 Opening
+02:48 The story everyone knows
+04:24 The waltz king
+05:45 A city after a defeat
+06:47 The choir
+07:51 The words
+09:10 Is the Danube blue?
+10:12 The first night
+11:05 How did it go?
+12:47 Without the words
+13:49 Paris
+15:08 London, and the world
+16:39 Not by Brahms
+17:41 New words
+18:53 Into space
+19:56 New Year in Vienna
+21:10 The verdict
+22:23 Listening again
+
+Sources: Britannica, the Johann Strauss Society and the Vienna Philharmonic on An der schönen blauen Donau, Op. 314, its first performance of 1867 and the New Year&#x27;s Concert. Read by a synthetic voice; script written and fact-checked by the show&#x27;s team. Additional sounds: Joseph Sardin, BigSoundBank.com (CC0).
+
+Art Song Translations (our sister project): free English translations of art songs: https://art-songs-translations.github.io/?src=myth · Translations in your own score: https://ko-fi.com/artsongtranslations
+
+More calm shows for the late hours: Embers of History (history), Slow Orbit (space), The Quiet Armoury (swords and armour). Every episode&#x27;s full script: https://garryassistantoffice-alt.github.io/myth/14.html
+
+On YouTube: Opera Stories https://www.youtube.com/@operastoriestv · Slow Orbit https://www.youtube.com/@sloworbitlectures
+Free line-by-line English translations of art songs: https://garryassistantoffice-alt.github.io/art-songs/</description>
+    <link>https://garryassistantoffice-alt.github.io/myth/14.html</link>
+    <itunes:image href="https://garryassistantoffice-alt.github.io/myth/myth-014-blue-danube.jpg"/>
+    <enclosure url="https://op3.dev/e/https://garryassistantoffice-alt.github.io/myth-audio/myth-014-blue-danube.mp3" length="22812255" type="audio/mpeg"/>
+    <guid isPermaLink="false">myth-014</guid>
+    <pubDate>Fri, 01 Jan 2027 14:47:21 +0000</pubDate>
+    <itunes:duration>1426</itunes:duration>
+    <itunes:season>2</itunes:season>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>13. Did Mice in the Organ Give Us Silent Night?</title>
     <description>A Christmas Day special. Inside: Oberndorf after the wars and the year without a summer, the young priest and the schoolmaster, what Gruber himself wrote down, the guitar, the organ, where the mice came from, words written two years before, the organ builder, the singing families who carried it across Europe and to New York, two lives, and the chapel by the river.
